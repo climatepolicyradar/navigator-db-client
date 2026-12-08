@@ -20,7 +20,7 @@ jobs:
     strategy:
       matrix:
         include:
-          - { repo: navigator-admin-backend, tool: poetry }
+          - { repo: navigator-admin-backend, tool: uv }
           - { repo: navigator-backend, tool: uv }
     steps:
       - name: Checkout repository
